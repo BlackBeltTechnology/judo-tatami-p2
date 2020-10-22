@@ -1,6 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001 XMLSchema-instance"
-    xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:ns1="http://www.w3.org/2001 XMLSchema-instance" ns1:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>hu.blackbelt.eclipse</groupId>
@@ -12,11 +10,11 @@
     <properties>
         <project-shortname>judo-tatami-p2</project-shortname>
         <project-repositoryId>BlackBeltTechnology/judo-tatami-p2</project-repositoryId>
-        <judo-tatami-version>1.1.0.20201022_020444_cb95088b_develop</judo-tatami-version>
+        <judo-tatami-version>1.1.0.20201022_133847_3d6174ea_develop</judo-tatami-version>
         <judo-epp-common-version>4.17.0.20201017_232051_3c226d6_develop</judo-epp-common-version>
-        <judo-meta-esm-version>1.1.0.20201020_154635_56d86ac_develop</judo-meta-esm-version>
-        <judo-meta-ui-version>1.0.0.20201021_101048_ef07028_develop</judo-meta-ui-version>
-        <epsilon-runtime-eclipse-version>1.2.2</epsilon-runtime-eclipse-version>
+        <judo-meta-esm-version>1.1.0.20201022_120939_3a8b473_develop</judo-meta-esm-version>
+        <judo-meta-ui-version>1.0.0.20201022_131336_49b7ef4_develop</judo-meta-ui-version>
+        <epsilon-runtime-eclipse-version>1.2.5.20201022_015722_171aff5_develop</epsilon-runtime-eclipse-version>
     </properties>
 
     <description>Judo Tatami P2 Repository</description>
