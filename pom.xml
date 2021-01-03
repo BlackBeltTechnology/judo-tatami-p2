@@ -10,7 +10,7 @@
     <properties>
         <project-shortname>judo-tatami-p2</project-shortname>
         <project-repositoryId>BlackBeltTechnology/judo-tatami-p2</project-repositoryId>
-        <judo-tatami-version>1.1.0.20201222_091554_5b0d9aa4_develop</judo-tatami-version>
+        <judo-tatami-version>1.1.0.20210103_210211_71e20ce8_develop</judo-tatami-version>
         <judo-epp-common-version>4.17.0.20201120_093218_ac5f5bd_develop</judo-epp-common-version>
         <judo-meta-esm-version>1.1.0.20201218_142118_21ce664_develop</judo-meta-esm-version>
         <judo-meta-ui-version>1.0.0.20201222_084404_a25ea81_develop</judo-meta-ui-version>
