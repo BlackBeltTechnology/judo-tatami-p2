@@ -10,7 +10,7 @@
     <properties>
         <project-shortname>judo-tatami-p2</project-shortname>
         <project-repositoryId>BlackBeltTechnology/judo-tatami-p2</project-repositoryId>
-        <judo-tatami-version>1.1.0.20210314_011225_21fa2cc0_feature_JNG_2563_AddParallelExecution</judo-tatami-version>
+        <judo-tatami-version>1.1.0.20210315_024358_54b5167c_develop</judo-tatami-version>
     </properties>
 
     <description>Judo Tatami P2 Repository</description>
