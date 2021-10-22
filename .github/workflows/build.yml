@@ -136,6 +136,7 @@ jobs:
       - name: Release P2
         run: |-
           ./mvnw -B -Dstyle.color=always \
+          -Drevision=${{ steps.version.outputs.version }} \
           -Dtycho.mode=maven \
           -Prelease-dummy,release-p2-judong \
           -DdeployOnly \
