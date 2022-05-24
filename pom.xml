@@ -6,7 +6,7 @@
     <packaging>pom</packaging>
     <name>Judo Tatami P2 site</name>
 	<version>${revision}</version>
-    
+
     <properties>
         <revision>1.0.0-SNAPSHOT</revision>
         <project-shortname>judo-tatami-p2</project-shortname>
@@ -23,7 +23,7 @@
         <url>https://github.com/${project-repositoryId}/issues</url>
         <system>GitHub Issues</system>
     </issueManagement>
-    
+
     <scm>
         <connection>scm:git:git@github.com:${project-repositoryId}.git</connection>
         <!--suppress UnresolvedMavenProperty -->
@@ -31,7 +31,7 @@
         </developerConnection>
         <url>http://github.com/${project-repositoryId}</url>
     </scm>
-    
+
     <developers>
         <developer>
             <id>robson</id>
@@ -64,7 +64,7 @@
                         <goals>
                             <goal>site</goal>
                         </goals>
-                        
+
                         <configuration>
                             <categoryFileURL>${basedir}/category.xml</categoryFileURL>
                             <featureDefinitions>
