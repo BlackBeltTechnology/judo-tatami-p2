@@ -6,13 +6,13 @@
     <packaging>pom</packaging>
     <name>Judo Tatami P2 site</name>
 	<version>${revision}</version>
-    
+
     <properties>
         <revision>1.0.0-SNAPSHOT</revision>
         <project-shortname>judo-tatami-p2</project-shortname>
         <project-repositoryId>BlackBeltTechnology/judo-tatami-p2</project-repositoryId>
         <judo-tatami-core-version>1.1.0.20220405_161751_7fec76d0_develop</judo-tatami-core-version>
-        <judo-tatami-client-version>1.1.0.20220427_095011_4b15321b_develop</judo-tatami-client-version>
+        <judo-tatami-client-version>1.1.0.20220525_184427_372ec2c1_feature_JNG_2690_Support_calling_parameterized_queries</judo-tatami-client-version>
     </properties>
 
     <description>Judo Tatami P2 Repository</description>
@@ -23,7 +23,7 @@
         <url>https://github.com/${project-repositoryId}/issues</url>
         <system>GitHub Issues</system>
     </issueManagement>
-    
+
     <scm>
         <connection>scm:git:git@github.com:${project-repositoryId}.git</connection>
         <!--suppress UnresolvedMavenProperty -->
@@ -31,7 +31,7 @@
         </developerConnection>
         <url>http://github.com/${project-repositoryId}</url>
     </scm>
-    
+
     <developers>
         <developer>
             <id>robson</id>
@@ -64,7 +64,7 @@
                         <goals>
                             <goal>site</goal>
                         </goals>
-                        
+
                         <configuration>
                             <categoryFileURL>${basedir}/category.xml</categoryFileURL>
                             <featureDefinitions>
