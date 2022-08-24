@@ -11,8 +11,8 @@
         <revision>1.0.0-SNAPSHOT</revision>
         <project-shortname>judo-tatami-p2</project-shortname>
         <project-repositoryId>BlackBeltTechnology/judo-tatami-p2</project-repositoryId>
-        <judo-tatami-core-version>1.1.0.20220629_124119_2b63ca1f_develop</judo-tatami-core-version>
-        <judo-tatami-client-version>1.1.0.20220629_164627_f9c586c6_develop</judo-tatami-client-version>
+        <judo-tatami-core-version>1.1.0.20220810_200702_369a22bd_develop</judo-tatami-core-version>
+        <judo-tatami-client-version>1.1.0.20220824_163905_6bc54d7f_develop</judo-tatami-client-version>
     </properties>
 
     <description>Judo Tatami P2 Repository</description>
