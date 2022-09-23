@@ -74,9 +74,9 @@
                                     <label>Judo Tatami ESM2UI feature</label>
                                     <providerName>${project.groupId}</providerName>
                                     <description>${project.description}</description>
-                                    <copyright>A copyright</copyright>
-                                    <license>A licence</license>
-                                    <generateSourceFeature>true</generateSourceFeature>
+									<copyright>BlackBelt Technology</copyright>
+									<license>Eclipse Public License - v 2.0 (https://www.eclipse.org/org/documents/epl-2.0/EPL-2.0.txt)</license>
+									<generateSourceFeature>true</generateSourceFeature>
                                     <artifacts>
                                         <artifact>
                                             <id>hu.blackbelt.judo.tatami:judo-tatami-core:${judo-tatami-core-version}</id>
