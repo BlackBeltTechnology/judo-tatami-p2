@@ -6,6 +6,7 @@
     <packaging>pom</packaging>
     <name>Judo Tatami P2 site</name>
 	<version>${revision}</version>
+
     
     <properties>
         <revision>1.0.0-SNAPSHOT</revision>
