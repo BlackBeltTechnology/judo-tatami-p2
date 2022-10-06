@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <site>
+
    <description>
       To install these features, point Eclipse at this site.
    </description>
@@ -18,6 +19,24 @@
    <category-def name="tatami_esm2ui_source" label="Judo Tatami ESM2UI Source">
       <description>
          Judo Tatami Esm2Ui source code.
+      </description>
+   </category-def>
+
+   <feature id="hu.blackbelt.judo.tatami.core.feature">
+      <category name="tatami_core"/>
+   </feature>
+   <category-def name="tatami_core" label="Judo Tatami Core">
+      <description>
+         Judo Tatami Core.
+      </description>
+   </category-def>
+
+   <feature id="hu.blackbelt.judo.tatami.core.feature.source">
+      <category name="tatami_core_source"/>
+   </feature>
+   <category-def name="tatami_core_source" label="Judo Tatami Core Source">
+      <description>
+         Judo Tatami Core source code.
       </description>
    </category-def>
 
