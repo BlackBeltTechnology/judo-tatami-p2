@@ -82,6 +82,11 @@
                                             <id>hu.blackbelt.judo.tatami:judo-tatami-esm2ui:${judo-tatami-client-version}</id>
                                             <transitive>false</transitive>
                                             <source>true</source>
+											<override>true</override>
+											<instructions>
+												<Import-Package>!lombok,*</Import-Package>
+												<Export-Package>*</Export-Package>
+											</instructions>
                                         </artifact>
                                     </artifacts>
                                 </feature>
@@ -98,6 +103,29 @@
                                     <artifacts>
                                         <artifact>
                                             <id>hu.blackbelt.judo.tatami:judo-tatami-core:${judo-tatami-core-version}</id>
+                                            <transitive>false</transitive>
+                                            <source>true</source>
+											<override>true</override>
+											<instructions>
+												<Import-Package>!lombok,*</Import-Package>
+												<Export-Package>*</Export-Package>
+											</instructions>
+                                        </artifact>
+                                    </artifacts>
+                                </feature>
+
+                                <feature>
+                                    <id>org.eclipse.emfcloud.emfjson-jackson.feature</id>
+                                    <version>2.2.0</version>
+                                    <label>EMF Json</label>
+                                    <providerName>${project.groupId}</providerName>
+                                    <description>${project.description}</description>
+                                    <copyright>A copyright</copyright>
+                                    <license>A licence</license>
+                                    <generateSourceFeature>true</generateSourceFeature>
+                                    <artifacts>
+                                        <artifact>
+                                            <id>org.eclipse.emfcloud:emfjson-jackson:2.2.0</id>
                                             <transitive>false</transitive>
                                             <source>true</source>
                                         </artifact>
