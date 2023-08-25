@@ -213,11 +213,6 @@
                                             <id>hu.blackbelt.judo.tatami:judo-tatami-esm2ui:${judo-tatami-client-version}</id>
                                             <transitive>false</transitive>
                                             <source>true</source>
-											<override>true</override>
-											<instructions>
-												<Import-Package>!lombok,*</Import-Package>
-												<Export-Package>*</Export-Package>
-											</instructions>
                                         </artifact>
                                     </artifacts>
                                 </feature>
@@ -236,11 +231,6 @@
                                             <id>hu.blackbelt.judo.tatami:judo-tatami-core:${judo-tatami-core-version}</id>
                                             <transitive>false</transitive>
                                             <source>true</source>
-											<override>true</override>
-											<instructions>
-												<Import-Package>!lombok,*</Import-Package>
-												<Export-Package>*</Export-Package>
-											</instructions>
                                         </artifact>
                                     </artifacts>
                                 </feature>
