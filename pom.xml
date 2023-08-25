@@ -12,7 +12,7 @@
         <project-shortname>judo-tatami-p2</project-shortname>
         <project-repositoryId>BlackBeltTechnology/judo-tatami-p2</project-repositoryId>
         <judo-tatami-core-version>1.1.4.20230825_125051_f3e8e90c_feature_JNG_5144_ReplaceLogger</judo-tatami-core-version>
-        <judo-tatami-client-version>1.1.0.20230825_134440_c10647b3_feature_JNG_5144_ReplaceLogger</judo-tatami-client-version>
+        <judo-tatami-client-version>1.1.0.20230825_185722_96e15603_feature_JNG_5144_ReplaceLogger</judo-tatami-client-version>
 
 		<!--suppress UnresolvedMavenProperty -->
 		<logback-test-config>${maven.multiModuleProjectDirectory}/logback-test.xml</logback-test-config>
