@@ -11,11 +11,13 @@
         <revision>1.0.0-SNAPSHOT</revision>
         <project-shortname>judo-tatami-p2</project-shortname>
         <project-repositoryId>BlackBeltTechnology/judo-tatami-p2</project-repositoryId>
-        <judo-tatami-core-version>1.1.4.20241118_012712_812a8cc6_develop</judo-tatami-core-version>
-        <judo-tatami-client-version>1.1.0.20241120_074409_32abc8b5_develop</judo-tatami-client-version>
+        <judo-tatami-core-version>1.1.4.20241126_215435_9b076a14_feature_JNG_5995_UpdateEclipse</judo-tatami-core-version>
+        <judo-tatami-client-version>1.1.0.20241126_220642_dbbcf9f3_feature_JNG_5995_UpdateEclipse</judo-tatami-client-version>
 
 		<!--suppress UnresolvedMavenProperty -->
 		<logback-test-config>${maven.multiModuleProjectDirectory}/logback-test.xml</logback-test-config>
+		<logback-version>1.5.12</logback-version>
+		<lombok-version>1.18.34</lombok-version>
 
 		<!-- Code Quality-->
 		<sonar-maven-plugin-version>3.9.1.2184</sonar-maven-plugin-version>
@@ -23,7 +25,7 @@
 		<sonar.java.coveragePlugin>jacoco</sonar.java.coveragePlugin>
 		<sonar.language>java</sonar.language>
 		<sonar.java.source>${java.version}</sonar.java.source>
-		<jacoco.version>0.8.8</jacoco.version>
+		<jacoco.version>0.8.12</jacoco.version>
     </properties>
 
     <description>Judo Tatami P2 Repository</description>
@@ -74,8 +76,8 @@
 		<dependency>
 			<groupId>ch.qos.logback</groupId>
 			<artifactId>logback-classic</artifactId>
-			<version>1.2.11</version>
-			<scope>test</scope>
+			<version>${logback-version}</version>
+			<scope>provided</scope>
 		</dependency>
 	</dependencies>
 
@@ -115,7 +117,7 @@
 						<dependency>
 							<groupId>org.projectlombok</groupId>
 							<artifactId>lombok</artifactId>
-							<version>1.18.24</version>
+							<version>${lombok-version}</version>
 						</dependency>
 					</dependencies>
 				</plugin>
