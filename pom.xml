@@ -11,8 +11,8 @@
         <revision>1.0.0-SNAPSHOT</revision>
         <project-shortname>judo-tatami-p2</project-shortname>
         <project-repositoryId>BlackBeltTechnology/judo-tatami-p2</project-repositoryId>
-        <judo-tatami-core-version>1.1.4.20250604_010316_7f602a18_feature_JNG_6310_UpdateEpsilon</judo-tatami-core-version>
-        <judo-tatami-client-version>1.1.0.20250604_011510_450bf432_feature_JNG_6310_UpdateEpsilon</judo-tatami-client-version>
+        <judo-tatami-core-version>1.1.4.20250604_121755_ca455534_feature_JNG_6310_UpdateEpsilon</judo-tatami-core-version>
+        <judo-tatami-client-version>1.1.0.20250604_122815_a46f10a4_feature_JNG_6310_UpdateEpsilon</judo-tatami-client-version>
 
 		<!--suppress UnresolvedMavenProperty -->
 		<logback-test-config>${maven.multiModuleProjectDirectory}/logback-test.xml</logback-test-config>
