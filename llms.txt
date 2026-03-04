@@ -1,0 +1,31 @@
+# Judo Tatami P2 Site
+
+> An Eclipse P2 update site that packages Judo Tatami framework artifacts as installable Eclipse features for Eclipse-based IDEs.
+
+Key facts:
+- Java 21 (Zulu distribution), Maven 3.9.4 with Maven Wrapper
+- Single-module project with `pom` packaging — no Java source code, purely build/packaging
+- Uses p2-maven-plugin 2.1.0 to convert Maven artifacts into an Eclipse P2 repository with OSGi features
+- Packages judo-tatami-core, judo-tatami-esm2ui (Editor Specific Model to UI), and emfjson-jackson as P2 features with source bundles
+- CI-friendly versioning via `${revision}` + flatten-maven-plugin
+- License: Eclipse Public License 2.0 (EPL-2.0)
+
+## Docs
+
+- [README.md](README.md): Project overview, build architecture diagrams, installation instructions
+- [AGENTS.md](AGENTS.md): Comprehensive developer guide with build commands, Maven profiles, directory structure, and coding conventions
+- [CONTRIBUTING.md](CONTRIBUTING.md): Development setup and contribution guidelines
+- [CI/CD Flow](.github/CIFLOW.md): Branching strategy, version numbering, GitHub Actions workflows
+
+## Key Configuration
+
+- [pom.xml](pom.xml): All build logic — P2 feature definitions, assembly, profiles, dependency versions
+- [category.xml](category.xml): Eclipse P2 site categories — controls how features appear in Eclipse's Install UI
+- [src/assembly/assembly.xml](src/assembly/assembly.xml): Assembly descriptor that packages target/repository/ as a ZIP
+
+## Optional
+
+- [.github/workflows/build.yml](.github/workflows/build.yml): CI build workflow
+- [.github/workflows/release.yml](.github/workflows/release.yml): Release workflow
+- [LICENSE.txt](LICENSE.txt): EPL-2.0 license text
+- [logback-test.xml](logback-test.xml): Test-time logging configuration
