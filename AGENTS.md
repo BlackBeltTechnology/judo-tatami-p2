@@ -72,7 +72,7 @@ Each feature also generates a corresponding `-source` feature with source bundle
 - **Maven 3.9.4** — Build orchestration (wrapper included)
 - **flatten-maven-plugin 1.1.0** — Resolves `${revision}` for CI-friendly versioning
 - **maven-assembly-plugin 2.5.3** — Packages the P2 site as a ZIP
-- **JaCoCo 0.8.12** — Code coverage measurement
+- **JaCoCo 0.8.16** — Code coverage measurement
 - **SonarQube 3.9.1** — Code quality analysis integration
 - **Wagon WebDAV (Jackrabbit 3.5.2)** — Uploads P2 site to Nexus via WebDAV
 - **sign-maven-plugin 1.1.0** — GPG artifact signing
